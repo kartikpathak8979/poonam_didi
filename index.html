@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Handmade crochet keychains, bouquets and amigurumi by Poonam Sharma. Custom crochet orders from Gokul, Mathura." />
+  <title>Poonam's Yarn World 🧶</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Nunito:wght@400;600;700&family=Dancing+Script:wght@700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<div class="yarn-bg" id="yarnBg"></div>
+
+<!-- NAV -->
+<nav>
+  <a class="nav-logo" href="#">Poonam's <span>Yarn World</span></a>
+  <ul class="nav-links">
+    <li><a href="#products">Shop</a></li>
+    <li><a href="#about">About</a></li>
+    <li><a href="#process">How It Works</a></li>
+    <li><a href="#gallery">Gallery</a></li>
+    <li><a href="#contact">Order</a></li>
+  </ul>
+  <button class="hamburger" id="hamburger" aria-label="Open menu">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<div class="mobile-menu" id="mobileMenu">
+  <a href="#products">🛍️ Shop</a>
+  <a href="#about">👋 About</a>
+  <a href="#process">📋 How It Works</a>
+  <a href="#gallery">🖼️ Gallery</a>
+  <a href="#contact">💌 Order</a>
+</div>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-blob blob1"></div>
+  <div class="hero-blob blob2"></div>
+  <div class="hero-blob blob3"></div>
+  <div class="hero-text">
+    <div class="hero-badge">🧶 Handmade with love · Gokul, Mathura</div>
+    <h1>Every stitch tells a <em>story</em> 🌸</h1>
+    <p>Hello! I'm <strong>Poonam Sharma</strong>. I hand-craft colourful, joyful crochet pieces — from adorable keychains to amigurumi friends and floral bouquets. Each one made with care, just for you.</p>
+    <div class="hero-btns">
+      <a href="#products" class="btn btn-primary">🛍️ Shop Now</a>
+      <a href="#contact" class="btn btn-outline">💌 Custom Order</a>
+    </div>
+  </div>
+  <div class="hero-image">
+    <div class="hero-card">
+      <div class="hero-card-emoji">🌸</div>
+      <div class="hero-card-text">Made with love</div>
+      <div class="hero-card-pill pill-1">🌿 Eco-friendly yarn</div>
+      <div class="hero-card-pill pill-2">✨ Custom orders</div>
+      <div class="hero-card-pill pill-3">💝 Gifting</div>
+    </div>
+  </div>
+</section>
+
+<!-- MARQUEE -->
+<div class="marquee-wrap">
+  <div class="marquee-track" id="marqueeTrack"></div>
+</div>
+
+<!-- PRODUCTS -->
+<section id="products">
+  <div class="products-header">
+    <div class="section-tag">🛍️ My Collection</div>
+    <h2 class="section-title">Handmade Goodies</h2>
+    <p class="section-subtitle">Every piece is crafted fresh just for you. Choose your favourite or ask for something custom!</p>
+  </div>
+  <div class="products-grid">
+
+    <!-- CARD 1: To add your photo, replace the emoji with: <img src="images/rose-bouquet.jpg" alt="Rose Bouquet" /> -->
+    <div class="product-card">
+      <div class="product-img" style="background:linear-gradient(135deg,#FFD6E3,#FFB3C8)">
+        🌸
+        <!-- <img src="images/rose-bouquet.jpg" alt="Rose Bouquet" /> -->
+      </div>
+      <div class="product-body">
+        <div class="product-tag">Bouquet</div>
+        <div class="product-name">Rose Bouquet</div>
+        <div class="product-desc">Soft handcrafted roses that never wilt. Perfect gift for any occasion.</div>
+        <div class="product-footer">
+          <div class="product-price">Starting <span>₹299</span></div>
+          <button class="product-btn" onclick="scrollToContact()">Order 💌</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- CARD 2 -->
+    <div class="product-card">
+      <div class="product-img" style="background:linear-gradient(135deg,#FFF3B0,#FFE066)">
+        🌻
+        <!-- <img src="images/sunflower.jpg" alt="Sunflower Bunch" /> -->
+      </div>
+      <div class="product-body">
+        <div class="product-tag">Bouquet</div>
+        <div class="product-name">Sunflower Bunch</div>
+        <div class="product-desc">Bright, cheerful sunflowers to light up any room or desk.</div>
+        <div class="product-footer">
+          <div class="product-price">Starting <span>₹249</span></div>
+          <button class="product-btn" onclick="scrollToContact()">Order 💌</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- CARD 3 -->
+    <div class="product-card">
+      <div class="product-img" style="background:linear-gradient(135deg,#EDD5FF,#CBA3FF)">
+        🐰
+        <!-- <img src="images/bunny.jpg" alt="Bunny Friend" /> -->
+      </div>
+      <div class="product-body">
+        <div class="product-tag">Amigurumi</div>
+        <div class="product-name">Bunny Friend</div>
+        <div class="product-desc">Adorable little bunny — a great companion or a gift for a little one.</div>
+        <div class="product-footer">
+          <div class="product-price">Starting <span>₹349</span></div>
+          <button class="product-btn" onclick="scrollToContact()">Order 💌</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- CARD 4 -->
+    <div class="product-card">
+      <div class="product-img" style="background:linear-gradient(135deg,#D4F5E9,#A8E6CF)">
+        🍓
+        <!-- <img src="images/strawberry.jpg" alt="Strawberry Charm" /> -->
+      </div>
+      <div class="product-body">
+        <div class="product-tag">Keychain</div>
+        <div class="product-name">Strawberry Charm</div>
+        <div class="product-desc">Carry a little sweetness everywhere with this cute bag charm.</div>
+        <div class="product-footer">
+          <div class="product-price">Starting <span>₹99</span></div>
+          <button class="product-btn" onclick="scrollToContact()">Order 💌</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- CARD 5 -->
+    <div class="product-card">
+      <div class="product-img" style="background:linear-gradient(135deg,#FFD9B0,#FFC080)">
+        🌈
+        <!-- <img src="images/rainbow.jpg" alt="Rainbow Cloud" /> -->
+      </div>
+      <div class="product-body">
+        <div class="product-tag">Keychain</div>
+        <div class="product-name">Rainbow Cloud</div>
+        <div class="product-desc">Pastel rainbow keychain — cheerful, colourful and beginner-loved.</div>
+        <div class="product-footer">
+          <div class="product-price">Starting <span>₹119</span></div>
+          <button class="product-btn" onclick="scrollToContact()">Order 💌</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- CARD 6 -->
+    <div class="product-card">
+      <div class="product-img" style="background:linear-gradient(135deg,#C8F0FF,#90D5FF)">
+        🐱
+        <!-- <img src="images/kitten.jpg" alt="Tiny Kitten" /> -->
+      </div>
+      <div class="product-body">
+        <div class="product-tag">Amigurumi</div>
+        <div class="product-name">Tiny Kitten</div>
+        <div class="product-desc">A cosy crocheted kitten — perfect for gifting or keeping!</div>
+        <div class="product-footer">
+          <div class="product-price">Starting <span>₹379</span></div>
+          <button class="product-btn" onclick="scrollToContact()">Order 💌</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- CARD 7 -->
+    <div class="product-card">
+      <div class="product-img" style="background:linear-gradient(135deg,#B5EAD7,#80D9B5)">
+        🌿
+        <!-- <img src="images/cactus.jpg" alt="Mini Cactus" /> -->
+      </div>
+      <div class="product-body">
+        <div class="product-tag">Decor</div>
+        <div class="product-name">Mini Cactus</div>
+        <div class="product-desc">A little desk cactus that never needs watering — cutest coworker!</div>
+        <div class="product-footer">
+          <div class="product-price">Starting <span>₹199</span></div>
+          <button class="product-btn" onclick="scrollToContact()">Order 💌</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- CARD 8 -->
+    <div class="product-card">
+      <div class="product-img" style="background:linear-gradient(135deg,#FFDDE1,#FFA3B0)">
+        🎀
+        <!-- <img src="images/custom.jpg" alt="Custom Order" /> -->
+      </div>
+      <div class="product-body">
+        <div class="product-tag">Custom</div>
+        <div class="product-name">Custom Order</div>
+        <div class="product-desc">Want something special? Tell me your idea and I'll make it happen!</div>
+        <div class="product-footer">
+          <div class="product-price"><span>Price on request</span></div>
+          <button class="product-btn" onclick="scrollToContact()">Chat 💬</button>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="about-visual">
+    <div class="about-bigcircle">🧶</div>
+    <div class="about-sticker sticker-a">🌸 Handmade always</div>
+    <div class="about-sticker sticker-b">💕 Made in Gokul</div>
+  </div>
+  <div class="about-text">
+    <div class="section-tag">👋 About Me</div>
+    <h2 class="section-title">Hi, I'm Poonam Sharma!</h2>
+    <p class="section-subtitle">I'm a passionate crocheter who turns colourful yarn into tiny joys. Based in Gokul, Mathura, I started crocheting because of my love for handmade things — and haven't stopped since. Every piece I make is filled with care, patience, and a little bit of magic. 🌟</p>
+    <div class="perks">
+      <div class="perk">
+        <div class="perk-icon">🎨</div>
+        <div>
+          <div class="perk-title">Colourful & Creative</div>
+          <div class="perk-desc">I love experimenting with vibrant colour combinations to make pieces that pop!</div>
+        </div>
+      </div>
+      <div class="perk">
+        <div class="perk-icon">💝</div>
+        <div>
+          <div class="perk-title">Made with Love</div>
+          <div class="perk-desc">Each item is made by my hands — no machines, no mass production. Pure handcraft.</div>
+        </div>
+      </div>
+      <div class="perk">
+        <div class="perk-icon">🛍️</div>
+        <div>
+          <div class="perk-title">Affordable Pricing</div>
+          <div class="perk-desc">Great quality doesn't have to be expensive. I keep prices fair and beginner-friendly.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROCESS -->
+<section id="process">
+  <div class="process-header">
+    <div class="section-tag">📋 How It Works</div>
+    <h2 class="section-title">Ordering is Easy!</h2>
+    <p class="section-subtitle">Getting your custom crochet piece is super simple. Here's how the magic happens:</p>
+  </div>
+  <div class="steps">
+    <div class="step">
+      <div class="step-num c1">💬</div>
+      <div>
+        <div class="step-title">Tell Me Your Idea</div>
+        <div class="step-desc">Drop me a message on Instagram or WhatsApp with your idea, colour preference, and size.</div>
+      </div>
+    </div>
+    <div class="step">
+      <div class="step-num c2">💰</div>
+      <div>
+        <div class="step-title">Get a Quote</div>
+        <div class="step-desc">I'll share a price and timeline. Totally transparent, no hidden costs.</div>
+      </div>
+    </div>
+    <div class="step">
+      <div class="step-num c3">🧶</div>
+      <div>
+        <div class="step-title">I Start Crafting</div>
+        <div class="step-desc">Once confirmed, I start crocheting with love and care. I'll share progress photos!</div>
+      </div>
+    </div>
+    <div class="step">
+      <div class="step-num c4">📦</div>
+      <div>
+        <div class="step-title">Delivered to You</div>
+        <div class="step-desc">Your finished piece ships to your door, lovingly packaged with a handwritten note.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section id="gallery">
+  <div class="gallery-header">
+    <div class="section-tag">🖼️ Gallery</div>
+    <h2 class="section-title">A Little Peek 🌸</h2>
+  </div>
+  <div class="gallery-grid">
+    <div class="gallery-tile gt1">🌸<!-- <img src="images/gallery-rose.jpg" alt="Rose Bouquet" /> --><span class="label">Rose Bouquet</span></div>
+    <div class="gallery-tile gt2">🍀<!-- <img src="images/gallery-clover.jpg" alt="Green Clover" /> --><span class="label">Green Clover</span></div>
+    <div class="gallery-tile gt3">🦋<!-- <img src="images/gallery-butterfly.jpg" alt="Butterfly Charm" /> --><span class="label">Butterfly Charm</span></div>
+    <div class="gallery-tile gt4">⭐<!-- <img src="images/gallery-star.jpg" alt="Star Mobile" /> --><span class="label">Star Mobile</span></div>
+    <div class="gallery-tile gt5">🐝<!-- <img src="images/gallery-bee.jpg" alt="Bee Keychain" /> --><span class="label">Bee Keychain</span></div>
+    <div class="gallery-tile gt6">❄️<!-- <img src="images/gallery-ice.jpg" alt="Ice Flower" /> --><span class="label">Ice Flower</span></div>
+    <div class="gallery-tile gt7">🍓<!-- <img src="images/gallery-strawberry.jpg" alt="Strawberry Set" /> --><span class="label">Strawberry Set</span></div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section id="love">
+  <div class="love-header">
+    <div class="section-tag">💌 Love Notes</div>
+    <h2 class="section-title">What People Say</h2>
+  </div>
+  <div class="testimonials">
+    <div class="testimonial">
+      <div class="t-avatar" style="background:#FFD6E3">😊</div>
+      <div class="t-stars">⭐⭐⭐⭐⭐</div>
+      <div class="t-text">"Poonam made the most adorable bunny keychain for my daughter's birthday. She absolutely loved it! The colours were so vibrant and quality was perfect."</div>
+      <div class="t-name">Priya Mehra</div>
+      <div class="t-loc">Delhi</div>
+    </div>
+    <div class="testimonial">
+      <div class="t-avatar" style="background:#D4F5E9">🌟</div>
+      <div class="t-stars">⭐⭐⭐⭐⭐</div>
+      <div class="t-text">"Ordered a custom sunflower bouquet as an anniversary gift. It was beyond beautiful! My wife keeps it on her desk. Will definitely order again."</div>
+      <div class="t-name">Rohit Joshi</div>
+      <div class="t-loc">Mathura</div>
+    </div>
+    <div class="testimonial">
+      <div class="t-avatar" style="background:#EDD5FF">💜</div>
+      <div class="t-stars">⭐⭐⭐⭐⭐</div>
+      <div class="t-text">"The strawberry keychains I ordered for my girls' group were a huge hit! Super affordable and packaged so nicely. Love Poonam's work!"</div>
+      <div class="t-name">Ankita Singh</div>
+      <div class="t-loc">Mumbai</div>
+    </div>
+    <div class="testimonial">
+      <div class="t-avatar" style="background:#FFF3B0">💛</div>
+      <div class="t-stars">⭐⭐⭐⭐⭐</div>
+      <div class="t-text">"Got a tiny cactus for my desk. It's the cutest thing ever! Poonam was so responsive and shared progress photos too. 10/10 experience."</div>
+      <div class="t-name">Simran Kapoor</div>
+      <div class="t-loc">Agra</div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <div class="section-tag" style="color:rgba(255,255,255,0.8)">📬 Get In Touch</div>
+  <h2 class="section-title">Ready to Order?</h2>
+  <p class="section-subtitle">Fill in the form or reach me directly — I'd love to make something special for you! 🌸</p>
+  <div class="contact-cards">
+    <a href="https://wa.me/919999999999" class="contact-card" target="_blank" rel="noopener">
+      <div class="contact-icon">💬</div>
+      <div>
+        <div class="contact-label">WhatsApp</div>
+        <div class="contact-value">+91 99999 99999</div>
+      </div>
+    </a>
+    <a href="https://instagram.com/poonam_yarns" class="contact-card" target="_blank" rel="noopener">
+      <div class="contact-icon">📸</div>
+      <div>
+        <div class="contact-label">Instagram</div>
+        <div class="contact-value">@poonam_yarns</div>
+      </div>
+    </a>
+    <a href="mailto:poonam@yarns.in" class="contact-card">
+      <div class="contact-icon">📧</div>
+      <div>
+        <div class="contact-label">Email</div>
+        <div class="contact-value">poonam@yarns.in</div>
+      </div>
+    </a>
+  </div>
+  <form class="contact-form" id="orderForm">
+    <input type="text" placeholder="Your Name 🌸" required />
+    <input type="tel"  placeholder="WhatsApp / Phone Number 📱" required />
+    <input type="text" placeholder="What would you like? (e.g. Rose bouquet, bunny keychain...)" required />
+    <textarea placeholder="Any extra details — colour, size, occasion, deadline? 💌"></textarea>
+    <button type="submit">Send My Order Request 🎀</button>
+  </form>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-brand">Poonam's Yarn World</div>
+  <div class="footer-copy">© 2026 Poonam Sharma · Made with <span class="footer-heart">♥</span> in Gokul, Mathura</div>
+</footer>
+
+<button class="btt" id="bttBtn" aria-label="Back to top" style="opacity:0;pointer-events:none;">↑</button>
+
+<script src="script.js"></script>
+</body>
+</html>
